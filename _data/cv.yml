@@ -103,16 +103,17 @@
             - Financé par le FONDECYT à la hauteur de 200 000 €
     - year: 2027-2029
     - title: Projet HOLOCRAY-PES
-      logo: assets/img/logo-UPsquared.png
+      logo: /assets/img/logo-UPsquared.png
+      logo_alt: UP-SQUARED
       description:
         - title: >-
             Contamination des milieux aquatiques par les pesticides
-            (organophosphorés, pyréthrinoïdes, néonicotinoïdes). 
-            Approche One Health - Lien entre santé environnementale, 
+            (organophosphorés, pyréthrinoïdes, néonicotinoïdes).
+            Approche One Health - Lien entre santé environnementale,
             santé animale et santé humaine.
           contents:
             - Porteur
-            - Financé par le programme UP-SQUARED à hauteur de 13 000 €        
+            - Financé par le programme UP-SQUARED à hauteur de 13 000 €
     - year: 2025-2029
     - title: Projet SOLID
       logo: /assets/img/logo_region_NA.png
