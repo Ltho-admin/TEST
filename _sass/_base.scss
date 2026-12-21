@@ -1423,3 +1423,13 @@ figure.cover {
     color: #23212d !important;
   }
 }
+
+// Taille des badges Altmetric (rosace) et Dimensions (cercle)
+.altmetric-embed a > img {
+  width: 45px !important;
+  height: 45px !important;
+}
+
+.__dimensions_badge_embed__ .__dimensions_Badge {
+  zoom: 0.7;
+}
