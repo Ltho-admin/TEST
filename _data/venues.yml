@@ -72,6 +72,10 @@
   url: https://www.int-res.com/journals/dao
   color: "#AD5721"
 
+"Biology"
+  url: https://www.mdpi.com/journal/biology
+  color: "#2596BE"
+
 "Crustaceana":
   url: https://brill.com/view/journals/cr/cr-overview.xml
   color: "#C49C87"
