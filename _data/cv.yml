@@ -93,7 +93,8 @@
               €
     - year: 2021-2024
     - title: Projet RECODE
-      logo: assets/img/Logo-ANR-bleu-RVB.png
+      logo:
+        - src: assets/img/Logo-ANR-bleu-RVB.png
       description:
         - title: >-
             Rethinking Ecological Corridor Design - a historical and
