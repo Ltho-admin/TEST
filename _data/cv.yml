@@ -143,16 +143,18 @@
     - title: Bourse de Thèse
       logos:
         - src: /assets/img/logo_GPCU_negatif.jpg
+          alt: Grand Poitiers
         - src: /assets/img/logo_region_NA.png
+          alt: Région Nouvelle-Aquitaine
       description:
         - title: >-
-            Les écrevisses exotiques envahissantes - vecteurs du pathogène 
+            Les écrevisses exotiques envahissantes - vecteurs du pathogène
             Aphanomyces astaci et impacts chez les écrevisses autochtones
           contents:
             - Directeur de Thèse
             - >-
-            Financé par la Commauté urbaine de Grand Poitiers et
-            par la Région Nouvelle-Aquitaine à hauteur de 108 000 €
+              Financé par la Communauté urbaine de Grand Poitiers et
+              par la Région Nouvelle-Aquitaine à hauteur de 108 000 €
     - year: 2021-2024
     - title: Projet RECODE
       logo: assets/img/Logo-ANR-bleu-RVB.png
