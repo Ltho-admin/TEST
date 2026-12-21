@@ -73,6 +73,7 @@
               AREBio - association de recherche en épidémiologies et biodiversité,
               Fédération départementale de pêche de Martinique et
               LIBio, UR4367, Université de Nancy)
+            - Porteur Principal
             - Financé par l’ANR à hauteur de 540 000 €
     - year: 2027-2029
     - title: Projet Statut pour la conservation du Poisson Gâle en Martinique
@@ -87,6 +88,19 @@
           contents:
             - Porteur Principal
             - Financé par l’OFB/ODE/DEAL à hauteur de 100 000 €
+    - year: 2026-2026
+    - title: Projet FONDECYT Regular 2026
+      logo: /assets/img/fondecyt_logo.png
+      logo_alt: FONDECYT
+      description:
+        - title: >-
+            Seasonal dynamics of freshwater invertebrate responses to 
+            pesticide contamination and water condition -
+            a multi-omics analysis at organism and community levels
+          contents:
+            - Porteur principal Nicolas Gouin, Université de La Serena (Chili)
+            - Participation à 20%
+            - Financé par le FONDECYT à la hauteur de 200 000 €
     - year: 2023-2026
     - title: Projet InCrust
       logos:
