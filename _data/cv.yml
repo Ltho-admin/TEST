@@ -58,13 +58,17 @@
   contents:
     - year: 2022-2026
     - title: Projet InCrust
+      logos:
+        - src: assets/img/DEAL-Martinique.png
+        - src: assets/img/OFB_190702_PHILOGENIQUE_JG-02.jpg
+        - src: assets/img/ODE_Logotype_2019.png
       description:
         - title: >-
             Inventaire des poissons et crustacés des eaux douces par
             métabarcoding en Martinique
           contents:
             - Porteur Principal
-            - Financé par l’OFB/ODE/DEAL à hauteur de 273 000€
+            - Financé par l’OFB/ODE/DEAL à hauteur de 273 000 €
     - year: 2024-2026
     - title: Projet Toxeau
       logo: assets/img/logo-UPsquared.png
@@ -89,12 +93,10 @@
           contents:
             - Participation à 30%
             - >-
-              Financé par l’OFB/partenaires non académiques à hauteur de 280 000
-              €
+              Financé par l’OFB/partenaires non académiques à hauteur de 280 000 €
     - year: 2021-2024
     - title: Projet RECODE
-      logo:
-        - src: assets/img/Logo-ANR-bleu-RVB.png
+      logo: assets/img/Logo-ANR-bleu-RVB.png
       description:
         - title: >-
             Rethinking Ecological Corridor Design - a historical and
