@@ -27,7 +27,7 @@
             </table>
           </div>
         {% endif %}
-        <div class="col-xs-10 cl-sm-10 {% if content.logo %}col-md-8{% else %}col-md-10{% endif %} mt-2 mt-md-0">
+        <div class="{% if content.logo or content.logos %}col{% else %}col-xs-10 cl-sm-10 col-md-10{% endif %} mt-2 mt-md-0">
           {% if content.title %}
             <h6 class="title font-weight-bold ml-1 ml-md-4">{{ content.title }}</h6>
           {% endif %}
@@ -112,15 +112,26 @@
             </div>
           {% endif %}
         </div>
-        {% if content.logo %}
-          <div class="col-md-2 d-flex align-items-center justify-content-center mt-2 mt-md-0">
-            <img
-              src="{{ content.logo | relative_url }}"
-              alt="{{ content.logo_alt | default: 'Logo' }}"
-              class="img-fluid"
-              style="max-height: 70px; max-width: 100%; object-fit: contain"
-              loading="lazy"
-            >
+        {% if content.logo or content.logos %}
+          <div class="col-auto d-flex flex-column align-items-center justify-content-center">
+            {% if content.logo %}
+              <img
+                src="{{ content.logo | relative_url }}"
+                alt="{{ content.logo_alt | default: 'Logo' }}"
+                style="width: 120px; max-height: 120px; object-fit: contain"
+                class="my-1"
+                loading="lazy"
+              >
+            {% endif %}
+            {% for logo in content.logos %}
+              <img
+                src="{{ logo.src | relative_url }}"
+                alt="{{ logo.alt | default: 'Logo' }}"
+                style="width: 120px; max-height: 120px; object-fit: contain"
+                class="my-1"
+                loading="lazy"
+              >
+            {% endfor %}
           </div>
         {% endif %}
       </div>
