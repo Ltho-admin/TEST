@@ -68,12 +68,25 @@
           contents:
             - >-
               5 partenaires dont 3 institutionnels
-              (EBI, université de Poitiers,
+              (EBI, Université de Poitiers,
               ANSES - Laboratoire de sécurité des aliments, Maisons-Alfort et Boulogne-sur-Mer,
-              AREBio association de recherche en épidémiologies et biodiversité,
+              AREBio - association de recherche en épidémiologies et biodiversité,
               Fédération départementale de pêche de Martinique et
               LIBio, UR4367, Université de Nancy)
             - Financé par l’ANR à hauteur de 540 000 €
+    - year: 2027-2029
+    - title: Projet Statut pour la conservation du Poisson Gâle en Martinique
+      logos:
+        - src: assets/img/DEAL-Martinique.png
+        - src: assets/img/OFB_190702_PHILOGENIQUE_JG-02.jpg
+        - src: assets/img/ODE_Logotype_2019.png
+      description:
+        - title: >-
+            Inventaire des poissons Gâle par
+            métabarcoding en Martinique
+          contents:
+            - Porteur Principal
+            - Financé par l’OFB/ODE/DEAL à hauteur de 100 000 €
     - year: 2023-2026
     - title: Projet InCrust
       logos:
