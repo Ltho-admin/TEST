@@ -118,8 +118,7 @@
               <img
                 src="{{ content.logo | relative_url }}"
                 alt="{{ content.logo_alt | default: 'Logo' }}"
-                style="width: 90px; max-height: 90px; object-fit: contain"
-                class="mx-1"
+                style="max-width: 90px; max-height: 90px; margin: 0 3px"
                 loading="lazy"
               >
             {% endif %}
@@ -127,8 +126,7 @@
               <img
                 src="{{ logo.src | relative_url }}"
                 alt="{{ logo.alt | default: 'Logo' }}"
-                style="width: 90px; max-height: 90px; object-fit: contain"
-                class="mx-1"
+                style="max-width: 90px; max-height: 90px; margin: 0 3px"
                 loading="lazy"
               >
             {% endfor %}
