@@ -251,3 +251,7 @@
 "MBMG":
   url: https://mbmg.pensoft.net/
   color: "#010026"
+
+"Sci.data":
+  url: https://www.nature.com/sdata/
+  color: "#2596BE"
