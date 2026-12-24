@@ -255,3 +255,7 @@
 "Sci.data":
   url: https://www.nature.com/sdata/
   color: "#2596BE"
+
+"Biologia":
+  url: https://link.springer.com/journal/11756
+  color: "#2B336C"
